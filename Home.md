@@ -6,7 +6,7 @@ Sessions will roughly have the following meeting structure:
 
 ## Details
 
-* When: 5 PM CET / 12 PM NYC Time
+* When: https://everytimezone.com/s/3ff6008c
 * Where: https://tinyurl.com/datasciencebb
   * 571-392-7650 PIN: 86183167
 * Email List: https://groups.google.com/forum/#!forum/stat_learning
