@@ -20,14 +20,14 @@ Sessions will roughly have the following meeting structure:
 | 2       | 2019-03-27 |     @Karin1910 |           |
 | 3       | 2019-04-03 | @mcortes-lopez |           |
 | 4       | 2019-04-10 | @AlexR84       |           |
-| 5       | TBD        |                |           |
-| 6       | TBD        |                |           |
-| 7       | TBD        |                |           |
-| 8       | TBD        |                |           |
-| 9       | TBD        | @schifferl     |           |
-| 10      | TBD        | @lgeistlinger  |           |
-| 11      | TBD        | @LiNk-NY       |           |
-| 12      | TBD        |                |           |
-| 13      | TBD        |                |           |
+| 5       | 2019-05-08 |                |           |
+| 6       | 2019-05-15 |                |           |
+| 7       | 2019-05-22 | @shbrief       |           |
+| 8       | 2019-05-29 |                |           |
+| 9       | 2019-06-05 | @schifferl     |           |
+| 10      | 2019-06-12 | @lgeistlinger  |           |
+| 11      | 2019-06-19 | @LiNk-NY       |           |
+| 12      | 2019-06-26 |                |           |
+| 13      | 2019-07-03 |                |           |
 
 ![MSMB](http://web.stanford.edu/class/bios221/book/images/MSFMB-Cover2-compressed.jpg)
