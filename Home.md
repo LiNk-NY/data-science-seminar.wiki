@@ -20,7 +20,7 @@ Sessions will roughly have the following meeting structure:
 | 2       | 2019-03-27 |     @Karin1910 |           |
 | 3       | 2019-04-03 | @mcortes-lopez |           |
 | 4       | 2019-04-10 | @AlexR84       |           |
-| 5       | 2019-05-08 |                |           |
+| 5       | 2019-05-08 | @greg-botwin, Ch 5, Review of 5.1 - 5.5               |           |
 | 6       | 2019-05-15 |                |           |
 | 7       | 2019-05-22 | @shbrief       |           |
 | 8       | 2019-05-29 |                |           |
