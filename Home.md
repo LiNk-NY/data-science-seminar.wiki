@@ -23,7 +23,7 @@ Sessions will roughly have the following meeting structure:
 | 5       | 2019-05-08 | @greg-botwin, Ch 5, Review of 5.1 - 5.5               |           |
 | 6       | 2019-05-15 |                |           |
 | 7       | 2019-05-22 | @shbrief       |           |
-| 8       | 2019-05-29 |                |           |
+| 8       | 2019-05-29 | @dombraccia    |           |
 | 9       | 2019-06-05 | @schifferl     |           |
 | 10      | 2019-06-12 | @lgeistlinger  |           |
 | 11      | 2019-06-19 | @LiNk-NY       |           |
