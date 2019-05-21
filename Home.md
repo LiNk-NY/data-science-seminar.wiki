@@ -6,7 +6,7 @@ Sessions will roughly have the following meeting structure:
 
 ## Details
 
-* When: https://everytimezone.com/s/8303ac60
+* When: https://everytimezone.com/s/a1ac92ee
 * Where: https://tinyurl.com/datasciencebb
   * 571-392-7650 PIN: 86183167
 * Email List: https://groups.google.com/forum/#!forum/stat_learning
