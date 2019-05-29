@@ -6,6 +6,7 @@ Sessions will roughly have the following meeting structure:
 
 ## Details
 
+* Modern Statistics for Modern Biology: http://web.stanford.edu/class/bios221/book/
 * When: https://everytimezone.com/s/a1ac92ee
 * Where: https://tinyurl.com/datasciencebb
   * 571-392-7650 PIN: 86183167
