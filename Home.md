@@ -25,10 +25,10 @@ Sessions will roughly have the following meeting structure:
 | 6       | 2019-05-15 |                |           |
 | 7       | 2019-05-22 | @shbrief       |           |
 | 8       | 2019-05-29 | @dombraccia    |           |
-| 9       | 2019-06-05 | @schifferl     |           |
-| 10      | 2019-06-12 | @lgeistlinger  |           |
-| 11      | 2019-06-19 | @LiNk-NY       |           |
-| 12      | 2019-06-26 |                |           |
-| 13      | 2019-07-03 |                |           |
+| 9       | 2019-06-12 | @schifferl     |           |
+| 10      | 2019-06-19 | @lgeistlinger  |           |
+| 11      | 2019-06-26 | @LiNk-NY       |           |
+| 12      | 2019-07-03 |                |           |
+| 13      | 2019-07-10 |                |           |
 
 ![MSMB](http://web.stanford.edu/class/bios221/book/images/MSFMB-Cover2-compressed.jpg)
