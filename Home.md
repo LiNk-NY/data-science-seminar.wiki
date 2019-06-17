@@ -26,9 +26,9 @@ Sessions will roughly have the following meeting structure:
 | 7       | 2019-05-22 | @shbrief       |           |
 | 8       | 2019-05-29 | @dombraccia    |           |
 | 9       | 2019-06-12 | @schifferl     |           |
-| 10      | 2019-06-19 | @lgeistlinger  |           |
-| 11      | 2019-06-26 | @LiNk-NY       |           |
-| 12      | 2019-07-03 |                |           |
-| 13      | 2019-07-10 |                |           |
+| 10      | 2019-07-03 | @lgeistlinger  |           |
+| 11      | 2019-07-10 | @LiNk-NY       |           |
+| 12      | 2019-07-17 |                |           |
+| 13      | 2019-07-23 |                |           |
 
 ![MSMB](http://web.stanford.edu/class/bios221/book/images/MSFMB-Cover2-compressed.jpg)
