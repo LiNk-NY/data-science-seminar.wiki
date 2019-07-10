@@ -28,7 +28,7 @@ Sessions will roughly have the following meeting structure:
 | 9       | 2019-06-12 | @schifferl     |           |
 | 10      | 2019-07-03 | @lgeistlinger  |           |
 | 11      | 2019-07-10 | @LiNk-NY       |           |
-| 12      | 2019-07-17 | @roland-zauner |           |
-| 13      | 2019-07-23 |                |           |
+| 12      | 2019-07-23 | @roland-zauner |           |
+| 13      | 2019-07-30 |                |           |
 
 ![MSMB](http://web.stanford.edu/class/bios221/book/images/MSFMB-Cover2-compressed.jpg)
