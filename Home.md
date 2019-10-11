@@ -1,34 +1,32 @@
-Sessions will roughly have the following meeting structure:
-
-- 15-20' discussion of exercises from previous book section 20-25’ presentation of new book section 
-- 10' explanation of one or more exercises from new book section 
-- Rest of time for open discussion
-
 ## Details
 
-* Modern Statistics for Modern Biology: http://web.stanford.edu/class/bios221/book/
-* When: https://everytimezone.com/s/a1ac92ee
+* Hernán MA, Robins JM (2020). [Causal Inference: What If][1]. Boca Raton: Chapman & Hall/CRC.
+* When: 5pm CET (Italy/Austria, GMT +02), 11am EDT (NYC, GMT-04): https://everytimezone.com/s/9e8fdace
 * Where: https://tinyurl.com/datasciencebb
-  * 571-392-7650 PIN: 86183167
 * Email List: https://groups.google.com/forum/#!forum/stat_learning
 
 ## Schedule
 
-| Chapter |    Date    |      Presenter | Exercises |
-|---------|:----------:|----------------|-----------|
-| Intro   | 2019-03-13 |      @lwaldron |           |
-| 1       | 2019-03-20 | @roland-zauner |           |
-| 2       | 2019-03-27 |     @Karin1910 |           |
-| 3       | 2019-04-03 | @mcortes-lopez |           |
-| 4       | 2019-04-10 | @AlexR84       |           |
-| 5       | 2019-05-08 | @greg-botwin, Ch 5, Review of 5.1 - 5.5               |           |
-| 6       | 2019-05-15 |                |           |
-| 7       | 2019-05-22 | @shbrief       |           |
-| 8       | 2019-05-29 | @dombraccia    |           |
-| 9       | 2019-06-12 | @schifferl     |           |
-| 10      | 2019-07-03 | @lgeistlinger  |           |
-| 11      | 2019-07-10 | @LiNk-NY       |           |
-| 12      | 2019-07-24 | @roland-zauner |           |
-| 13      | 2019-07-31 |                |           |
+| Sections |    Date    |      Presenter | Exercises |
+|----------|:----------:|----------------|-----------|
+| Intro    | 2019-10-16 |   Levi & Arne  |           |
+| 1.1-1.5  | 2019-10-23 |                |           |
+| OFF      | 2019-10-30 |  none          |    none   |
+| OFF      | 2019-11-06 |  none          |    none   |
+| 2.1-2.3  | 2019-11-13 |                |           |
+| 2.4      | 2019-11-20 |                |           |
+| 3.1-3.3  | 2019-11-27 |                |           |
+| 3.4-3.6  | 2019-12-04 |                |           |
+| 4.1-4.3  | 2019-12-11 |                |           |
+| 4.4-4.6  | 2019-12-18 |                |           |
+| OFF      | 2019-12-25 |  none          |    none   |
+| OFF      | 2020-01-01 |  none          |    none   |
+| 5.1-5.3  | 2020-01-08 |                |           |
+| 5.4-5.6  | 2020-01-15 |                |           |
+| 6.1-6.2  | 2020-01-22 |                |           |
+| 6.3-6.4  | 2020-01-29 |                |           |
+| 6.5-6.6  | 2020-02-05 |                |           |
 
-![MSMB](http://web.stanford.edu/class/bios221/book/images/MSFMB-Cover2-compressed.jpg)
+* Time will be one hour earlier in North America, see: https://everytimezone.com/s/92d71f09
+
+[1]: https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/
