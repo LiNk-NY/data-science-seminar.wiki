@@ -7,26 +7,35 @@
 
 ## Schedule
 
-| Sections |    Date    |      Presenter | Exercises |
-|----------|:----------:|----------------|-----------|
-| Intro    | 2019-10-16 |   Levi & Arne  |           |
-| 1.1-1.5  | 2019-10-23 |  roland        |           |
-| OFF      | 2019-10-30 |  none          |    none   |
-| OFF      | 2019-11-06 |  none          |    none   |
-| 2.1-2.3  | 2019-11-13 |  Peter K.      |           |
-| 2.4      | 2019-11-20 |  Merv          |           |
-| 3.1-3.3  | 2019-11-27 |  Martin        |           |
-| 3.4-3.6  | 2019-12-04 |  Peter C.      |           |
-| 4.1-4.3  | 2019-12-11 |  Greg          |           |
-| 4.4-4.6  | 2019-12-18 |  Sehyun        |           |
-| OFF      | 2019-12-25 |  none          |    none   |
-| OFF      | 2020-01-01 |  none          |    none   |
-| 5.1-5.3  | 2020-01-08 |  Hanna         |           |
-| 5.4-5.6  | 2020-01-15 |  Jiaqi         |           |
-| 6.1-6.2  | 2020-01-22 |  Aurel Prosz   |           |
-| 6.3-6.4  | 2020-01-29 |                |           |
-| 6.5-6.6  | 2020-02-05 |                |           |
+| Sections |    Date    |      Presenter |
+|----------|:----------:|----------------|
+| Intro    | 2019-10-16 |   Levi & Arne  |
+| 1.1-1.5  | 2019-10-23 |  roland        |
+| OFF      | 2019-10-30 |  none          |
+| OFF      | 2019-11-06 |  none          |
+| 2.1-2.3  | 2019-11-13 |  Peter K.      |
+| 2.4      | 2019-11-20 |  Merv          |
+| 3.1-3.3  | 2019-11-27 |  Martin        |
+| 3.4-3.6  | 2019-12-04 |  Peter C.      |
+| 4.1-4.3  | 2019-12-11 |  Greg          |
+| 4.4-4.6  | 2019-12-18 |  Sehyun        |
+| OFF      | 2019-12-25 |  none          |
+| OFF      | 2020-01-01 |  none          |
+| 5.1-5.3  | 2020-01-08 |  Hanna         |
+| 5.4-5.6  | 2020-01-15 |  Jiaqi         |
+| 6.1-6.2  | 2020-01-22 |  Aurel Prosz   |
+| 6.3-6.4  | 2020-03-18* |                |
+| 6.5-6.6  | 2020-03-25* |                |
+| | 2020-04-01 | |
+| | 2020-04-08 | |
+| | 2020-04-15 | |
+| | 2020-04-22 | |
+| | 2020-04-29 | |
+| | 2020-05-06 | |
+| | 2020-05-13 | |
+| | 2020-05-20 | |
+| | 2020-05-27 | |
 
-* Time will be one hour earlier in North America, see: https://everytimezone.com/s/92d71f09
+* Time will be noon in North America, see: https://everytimezone.com/s/92d71f09
 
 [1]: https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/
