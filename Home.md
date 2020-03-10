@@ -1,7 +1,7 @@
 ## Details
 
 * Hernán MA, Robins JM (2020). [Causal Inference: What If][1]. Boca Raton: Chapman & Hall/CRC.
-* When: 5pm CET (Italy/Austria, GMT +02), 11am EDT (NYC, GMT-04): https://everytimezone.com/s/9e8fdace
+* When: 5pm CET (Italy/Austria, GMT +02). This is noon NYC time in March ([March in any time zone][March time]) and 11am NYC time in April+ ([April+ in any time zone][April+ time])
 * Where: https://tinyurl.com/datasciencebb
 * Email List: https://groups.google.com/forum/#!forum/stat_learning
 
@@ -24,9 +24,9 @@
 | 5.1-5.3  | 2020-01-08 |  Hanna         |
 | 5.4-5.6  | 2020-01-15 |  Jiaqi         |
 | 6.1-6.2  | 2020-01-22 |  Aurel Prosz   |
-| 6.3-6.4  | 2020-03-18* |                |
-| 6.5-6.6  | 2020-03-25* |                |
-| | 2020-04-01 | |
+| 6.3-6.4  | 2020-03-18 ([March time][]) |                |
+| 6.5-6.6  | 2020-03-25 ([March time][]) |                |
+| | 2020-04-01 ([April+ time][]) | |
 | | 2020-04-08 | |
 | | 2020-04-15 | |
 | | 2020-04-22 | |
@@ -36,6 +36,7 @@
 | | 2020-05-20 | |
 | | 2020-05-27 | |
 
-* Time will be noon in North America, see: https://everytimezone.com/s/92d71f09
+[March time]: https://everytimezone.com/s/dbc02a3c
+[April+ time]: https://everytimezone.com/s/a784470e
 
 [1]: https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/
