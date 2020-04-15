@@ -41,7 +41,7 @@ Here is a [page with PDFs](https://paperpile.com/shared/AoXdk4). If you use Pape
 
 ### Technologies for RNA + protein
 1. Peterson VM, Zhang KX, Kumar N, Wong J, Li L, Wilson DC, Moore R, McClanahan TK, Sadekova S, Klappenbach JA: **Multiplexed quantification of proteins and transcripts in single cells**. *Nat. Biotechnol.* 2017, **35**:936--939.
-1. 1. Stoeckius M, Hafemeister C, Stephenson W, Houck-Loomis B, Chattopadhyay PK, Swerdlow H, Satija R, Smibert P: **Simultaneous epitope and transcriptome measurement in single cells**. *Nat. Methods* 2017, **14**:865--868.
+1. Stoeckius M, Hafemeister C, Stephenson W, Houck-Loomis B, Chattopadhyay PK, Swerdlow H, Satija R, Smibert P: **Simultaneous epitope and transcriptome measurement in single cells**. *Nat. Methods* 2017, **14**:865--868.
 
 ### Technologies for RNA + epigenetics
 1. Angermueller C, Clark SJ, Lee HJ, Macaulay IC, Teng MJ, Hu TX, Krueger F, Smallwood S, Ponting CP, Voet T, Kelsey G, Stegle O, Reik W: **Parallel single-cell sequencing links transcriptional and epigenetic heterogeneity**. *Nat. Methods* 2016, **13**:229--232.
