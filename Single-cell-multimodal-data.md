@@ -16,7 +16,7 @@
 
 ## Article ideas
 
-Here is a [page with PDFs](https://paperpile.com/shared/AoXdk4). If you use Paperpile, here is a [shared folder](https://paperpile.com/shared/4XWNRZ) you can add to and see any additions. Formatting below done by https://euangoddard.github.io/clipboard2markdown/. 
+Here is a [page with PDFs](https://paperpile.com/shared/AoXdk4). If you use Paperpile, here is a [shared folder](https://paperpile.com/shared/4XWNRZ) you can join to make and access additions. Formatting below done by https://euangoddard.github.io/clipboard2markdown/. 
 
 ### Nature Methods January 2020 special issue
 
