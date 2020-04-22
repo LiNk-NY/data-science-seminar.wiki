@@ -32,6 +32,9 @@ Here is a [page with PDFs](https://paperpile.com/shared/AoXdk4). If you use Pape
 1. Hu Y, An Q, Sheu K, Trejo B, Fan S, Guo Y: **Single Cell Multi-Omics Technology: Methodology and Application**. *Front Cell Dev Biol* 2018, **6**:28.
 1. Macaulay IC, Ponting CP, Voet T: **Single-Cell Multiomics: Multiple Measurements from Single Cells**. *Trends Genet.* 2017, **33**:155--168.
 1. Amezquita RA, Lun ATL, Becht E, Carey VJ, Carpp LN, Geistlinger L, Marini F, Rue-Albrecht K, Risso D, Soneson C, Waldron L, Pagès H, Smith ML, Huber W, Morgan M, Gottardo R, Hicks SC: **Orchestrating single-cell analysis with Bioconductor**. *Nat. Methods* 2020, **17**:137--145.
+1. Trapnell C: **Defining cell types and states with single-cell genomics**. *Genome Research* 2015, **25**:1491-1498. 
+1. Leonavicius K, Nainys J, Kuciauskas D and Mazutis L: **Multi-omics at single-cell resolution: comparison of experimental and data fusion approaches**. *Current opinion in biotechnology* 2019, **55**, 159-166.
+1. Stuart T and Satija R: **Integrative single-cell analysis**. *Nature Reviews Genetics* 2019, **20**:257-272.
 
 ### Technologies for RNA + DNA
 1. Mateo LJ, Murphy SE, Hafner A, Cinquini IS, Walker CA, Boettiger AN: **Visualizing DNA folding and RNA in embryos at single-cell resolution**. *Nature* 2019, **568**:49--54.
@@ -45,9 +48,14 @@ Here is a [page with PDFs](https://paperpile.com/shared/AoXdk4). If you use Pape
 
 ### Technologies for RNA + epigenetics
 1. Angermueller C, Clark SJ, Lee HJ, Macaulay IC, Teng MJ, Hu TX, Krueger F, Smallwood S, Ponting CP, Voet T, Kelsey G, Stegle O, Reik W: **Parallel single-cell sequencing links transcriptional and epigenetic heterogeneity**. *Nat. Methods* 2016, **13**:229--232.
+1. Cao J, Cusanovich DA, Ramani V, Aghamirzaie D, Pliner HA, Hill AJ, Daza RM, McFaline-Figueroa JL, Packer JS, Christiansen L and Steemers FJ: **Joint profiling of chromatin accessibility and gene expression in thousands of single cells**. *Science* 2018, **361**:1380-1385.
 
 ### Technologies for DNA + epigenetics
 1. Li G, Liu Y, Zhang Y, Kubo N, Yu M, Fang R, Kellis M, Ren B: **Joint profiling of DNA methylation and chromatin architecture in single cells**. *Nat. Methods* 2019, **16**:991--993.
 
 ### Technologies for 3+ modes
 1. Hou Y, Guo H, Cao C, Li X, Hu B, Zhu P, Wu X, Wen L, Tang F, Huang Y, Peng J: **Single-cell triple omics sequencing reveals genetic, epigenetic, and transcriptomic heterogeneity in hepatocellular carcinomas**. *Cell Res.* 2016, **26**:304--319.
+
+### Technologies for spatial
+1. Rodriques SG, Stickels RR, Goeva A, Martin CA, Murray E, Vanderburg CR, Welch J, Chen LM, Chen F and Macosko EZ: **Slide-seq: A scalable technology for measuring genome-wide expression at high spatial resolution**. *Science* 2019., **363**:1463-1467.
+1. Stickels RR, Murray E, Kumar P, Li J, Marshall JL, Di Bella D, Arlotta P, Macosko EZ and Chen F: **Sensitive spatial genome wide expression profiling at cellular resolution**. *bioRxiv* 2020.
