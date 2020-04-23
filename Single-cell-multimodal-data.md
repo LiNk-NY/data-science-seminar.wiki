@@ -2,17 +2,17 @@
 
 ## Details
 
-* When and Where: TBD
+* Where: online
+* When: being determined at https://doodle.com/poll/3ry8kg66yv3rsbvq
 
 ## Schedule
 
 | Paper |    Date    |      Presenter |
 |----------|:----------:|----------------|
-|    | 2020-04-22 | |
-|    | 2020-04-29 | |
-|    | 2020-05-06 | |
-|    | 2020-05-13 | |
-|    | 2020-05-20 | |
+|    | 2020-04-2n | |
+|    | 2020-05-0n | |
+|    | 2020-05-1n | |
+|    | 2020-05-2n | |
 
 ## Article ideas
 
