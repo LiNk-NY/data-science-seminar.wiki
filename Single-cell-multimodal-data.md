@@ -3,16 +3,16 @@
 ## Details
 
 * Where: online
-* When: being determined at https://doodle.com/poll/3ry8kg66yv3rsbvq
+* When: Monday, 8am EST / 12PM Central European Time
 
 ## Schedule
 
 | Paper |    Date    |      Presenter |
 |----------|:----------:|----------------|
-|    | 2020-04-2n | |
-|    | 2020-05-0n | |
-|    | 2020-05-1n | |
-|    | 2020-05-2n | |
+|   Secret Life of Cells | 2020-05-4n | Kelly Eckenrode |
+|    | 2020-05-11n | |
+|    | 2020-05-18n | |
+|    | 2020-05-25n | |
 
 ## Article ideas
 
