@@ -3,7 +3,7 @@
 ## Details
 
 * Where: online
-* When: Monday, 8am EST / 12PM Central European Time
+* When: Monday, 8am EST / 2PM Central European Time
 
 ## Schedule
 
