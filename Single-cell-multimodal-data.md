@@ -11,9 +11,9 @@
 | Paper |    Date    |      Presenter |  materials produced |
 |----------|:----------:|----------------|----------------|
 |   The secret life of cells | 2020-05-4 | Kelly Eckenrode | [slides](https://drive.google.com/open?id=19yULkGQJhefzTeS2Xkx2pMgJZtNYOibY0db5vSEezmM) [video](https://zoom.us/rec/share/_5J5CvKq6GxOYdbT627EZ6QnPbjJX6a8hyAdq_den05r8C5XYRBKvS5AhsqvMNVH) |
-|   Computational methods for single-cell omics across modalities | 2020-05-11 | Dario Righelli |
+|    | 2020-05-11 |  |
 |  Integrative single-cell analysis  | 2020-05-18 | Dominik Szabo |
-|    | 2020-05-25 | |
+|  Computational methods for single-cell omics across modalities  | 2020-05-25 | Dario Righelli |
 
 ## Article ideas
 
