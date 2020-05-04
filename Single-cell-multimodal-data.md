@@ -11,7 +11,7 @@
 | Paper |    Date    |      Presenter |
 |----------|:----------:|----------------|
 |   The secret life of cells | 2020-05-4 | Kelly Eckenrode |
-|    | 2020-05-11 | |
+|   Computational methods for single-cell omics across modalities | 2020-05-11 | Dario Righelli |
 |    | 2020-05-18 | Dominik Szabo |
 |    | 2020-05-25 | |
 
