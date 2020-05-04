@@ -15,7 +15,18 @@
 |  Integrative single-cell analysis  | 2020-05-18 | Dominik Szabo |
 |  Computational methods for single-cell omics across modalities  | 2020-05-25 | Dario Righelli |
 | | 2020-06-01 | |
-| |2020-06-08 | |
+| | 2020-06-08 | |
+| | 2020-06-15 | |
+| | 2020-06-22 | |
+| | 2020-06-29 | |
+| | 2020-07-06 | |
+| | 2020-07-13 | |
+| | 2020-07-20 | |
+| | 2020-07-27 | |
+| | 2020-08-03 | |
+| | 2020-08-10 | |
+| | 2020-08-17 | |
+
 
 ## Article ideas
 
