@@ -12,7 +12,7 @@
 |----------|:----------:|----------------|
 |   The secret life of cells | 2020-05-4 | Kelly Eckenrode |
 |   Computational methods for single-cell omics across modalities | 2020-05-11 | Dario Righelli |
-|    | 2020-05-18 | Dominik Szabo |
+|  Integrative single-cell analysis  | 2020-05-18 | Dominik Szabo |
 |    | 2020-05-25 | |
 
 ## Article ideas
