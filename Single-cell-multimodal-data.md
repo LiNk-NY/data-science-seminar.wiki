@@ -12,7 +12,7 @@
 |----------|:----------:|----------------|
 |   The secret life of cells | 2020-05-4 | Kelly Eckenrode |
 |    | 2020-05-11 | |
-|    | 2020-05-18 | |
+|    | 2020-05-18 | Dominik Szabo |
 |    | 2020-05-25 | |
 
 ## Article ideas
