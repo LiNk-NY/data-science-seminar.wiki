@@ -8,14 +8,16 @@
 
 ## Schedule
 
-| Paper |    Date    |      Presenter |
-|----------|:----------:|----------------|
-|   The secret life of cells | 2020-05-4 | Kelly Eckenrode |
+| Paper |    Date    |      Presenter |  materials |
+|----------|:----------:|----------------|----------------|
+|   The secret life of cells | 2020-05-4 | Kelly Eckenrode | [slides](https://drive.google.com/open?id=19yULkGQJhefzTeS2Xkx2pMgJZtNYOibY0db5vSEezmM) [video](https://zoom.us/rec/share/_5J5CvKq6GxOYdbT627EZ6QnPbjJX6a8hyAdq_den05r8C5XYRBKvS5AhsqvMNVH) |
 |   Computational methods for single-cell omics across modalities | 2020-05-11 | Dario Righelli |
 |  Integrative single-cell analysis  | 2020-05-18 | Dominik Szabo |
 |    | 2020-05-25 | |
 
 ## Article ideas
+
+These are just suggestions to help people find articles, but definitely feel free to choose others not listed here. 
 
 Here is a [page with PDFs](https://paperpile.com/shared/AoXdk4). If you use Paperpile, here is a [shared folder](https://paperpile.com/shared/4XWNRZ) you can join to make and access additions. Formatting below done by https://euangoddard.github.io/clipboard2markdown/. 
 
