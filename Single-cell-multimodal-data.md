@@ -3,7 +3,7 @@
 ## Details
 
 * Where: online
-* When: Monday, 8am EDT / 2PM Central European Time
+* When: Monday, 8am EDT / 2PM Central European Time ([any time zone](https://everytimezone.com/s/e29576c6))
 * Meeting notes and PDFs: [https://tinyurl.com/yc6yjkr8](https://tinyurl.com/yc6yjkr8)
 
 ## Schedule
