@@ -15,7 +15,7 @@
 |  Integrative single-cell analysis  | 2020-05-18 | Dominik Szabo |
 |  Computational methods for single-cell omics across modalities  | 2020-05-25 | Dario Righelli |
 | CiteFuse enables multi-modal analysis of CITE-seq data | 2020-06-01 | Isaac Virshup |
-| | 2020-06-08 | |
+|  Parallel single-cell sequencing links transcriptional and epigenetic heterogeneity| 2020-06-08 | Zhiyuan Hu|
 | | 2020-06-15 | |
 | | 2020-06-22 | |
 | | 2020-06-29 | |
