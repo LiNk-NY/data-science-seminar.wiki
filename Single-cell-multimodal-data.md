@@ -17,7 +17,7 @@
 | CiteFuse enables multi-modal analysis of CITE-seq data | 2020-06-01 | Isaac Virshup |
 |  Parallel single-cell sequencing links transcriptional and epigenetic heterogeneity| 2020-06-08 | Zhiyuan Hu|
 | | 2020-06-15 | |
-| | 2020-06-22 | |
+| | 2020-06-22 | Sehyun Oh |
 | | 2020-06-29 | |
 | | 2020-07-06 | |
 | | 2020-07-13 | |
