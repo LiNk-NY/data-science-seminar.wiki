@@ -32,9 +32,9 @@
 | none    | 2020-04-29 | none |
 | 7.3-7.4 | 2020-05-06 | Thomas |
 | 7.5-7.6 | 2020-05-13 | Roland |
-| none | 2020-05-20 | none |
-| 8.1-8.3| 2020-05-27 | |
-| 8.4-8.6 | 2020-06-03 | |
+| 8.1-8.3 | 2020-05-20 | Chloe |
+| 8.4-8.6 | 2020-05-27 |  |
+| | 2020-06-03 | |
 
 [March time]: https://everytimezone.com/s/dbc02a3c
 [April+ time]: https://everytimezone.com/s/a784470e
