@@ -19,7 +19,7 @@
 | Joint profiling of chromatin accessibility and gene expression in thousands of single cells | 2020-06-15 | Davide Risso | 
 | | 2020-06-22 | Sehyun Oh |
 | | 2020-06-29 | |
-| | 2020-07-06 | |
+| Special presentation: ""scAI: an unsupervised approach for the integrative analysis of parallel single-cell transcriptomic and epigenomic profiles"| 2020-07-06 |Suoqin Jin |
 | | 2020-07-13 | |
 | | 2020-07-20 | |
 | | 2020-07-27 | |
