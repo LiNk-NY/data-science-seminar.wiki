@@ -2,9 +2,9 @@
 
 ## Details
 
-* Where: online
 * When: Monday, 8am EDT / 2PM Central European Time ([any time zone](https://everytimezone.com/s/e29576c6))
 * Meeting notes and PDFs: [https://tinyurl.com/yc6yjkr8](https://tinyurl.com/yc6yjkr8)
+* Where: see Zoom details under [Meeting notes and PDFs](https://tinyurl.com/yc6yjkr8)
 
 ## Schedule
 
@@ -32,7 +32,7 @@
 
 These are just suggestions to help people find articles, but definitely feel free to choose others not listed here. 
 
-Here is a [page with PDFs](https://paperpile.com/shared/AoXdk4). If you use Paperpile, here is a [shared folder](https://paperpile.com/shared/4XWNRZ) you can join to make and access additions. Formatting below done by https://euangoddard.github.io/clipboard2markdown/. 
+Here is a [page with PDFs](https://paperpile.com/shared/714CgC). If you use Paperpile, request access to this [shared folder](https://paperpile.com/shared/4XWNRZ) to make and access additions. Formatting below done by https://euangoddard.github.io/clipboard2markdown/. 
 
 ### Nature Methods January 2020 special issue
 
