@@ -37,9 +37,9 @@ Here is a [page with PDFs](https://paperpile.com/shared/714CgC). If you use Pape
 ### Nature Methods January 2020 special issue
 
 1. **Method of the Year 2019: Single-cell multimodal omics**. *Nat. Methods* 2020, **17**:1.
-1. Eisenstein M: **The secret life of cells**. *Nat. Methods* 2020, **17**:7--10.
+1. ~~Eisenstein M: **The secret life of cells**. *Nat. Methods* 2020, **17**:7--10.~~
 1. Schier AF: **Single-cell biology: beyond the sum of its parts**. *Nat. Methods* 2020, **17**:17--20.
-1. Efremova M, Teichmann SA: **Computational methods for single-cell omics across modalities**. *Nat. Methods* 2020, **17**:14--17.
+1. ~~Efremova M, Teichmann SA: **Computational methods for single-cell omics across modalities**. *Nat. Methods* 2020, **17**:14--17.~~
 1. Zhu C, Preissl S, Ren B: **Single-cell multimodal omics: the power of many**. *Nat. Methods* 2020, **17**:11--14.
 
 ### Review papers
@@ -50,7 +50,7 @@ Here is a [page with PDFs](https://paperpile.com/shared/714CgC). If you use Pape
 1. Amezquita RA, Lun ATL, Becht E, Carey VJ, Carpp LN, Geistlinger L, Marini F, Rue-Albrecht K, Risso D, Soneson C, Waldron L, Pagès H, Smith ML, Huber W, Morgan M, Gottardo R, Hicks SC: **Orchestrating single-cell analysis with Bioconductor**. *Nat. Methods* 2020, **17**:137--145.
 1. Trapnell C: **Defining cell types and states with single-cell genomics**. *Genome Research* 2015, **25**:1491-1498. 
 1. Leonavicius K, Nainys J, Kuciauskas D and Mazutis L: **Multi-omics at single-cell resolution: comparison of experimental and data fusion approaches**. *Current opinion in biotechnology* 2019, **55**, 159-166.
-1. Stuart T and Satija R: **Integrative single-cell analysis**. *Nature Reviews Genetics* 2019, **20**:257-272.
+1. ~~Stuart T and Satija R: **Integrative single-cell analysis**. *Nature Reviews Genetics* 2019, **20**:257-272.~~
 
 ### Technologies for RNA + DNA
 1. Mateo LJ, Murphy SE, Hafner A, Cinquini IS, Walker CA, Boettiger AN: **Visualizing DNA folding and RNA in embryos at single-cell resolution**. *Nature* 2019, **568**:49--54.
@@ -63,8 +63,8 @@ Here is a [page with PDFs](https://paperpile.com/shared/714CgC). If you use Pape
 1. Stoeckius M, Hafemeister C, Stephenson W, Houck-Loomis B, Chattopadhyay PK, Swerdlow H, Satija R, Smibert P: **Simultaneous epitope and transcriptome measurement in single cells**. *Nat. Methods* 2017, **14**:865--868.
 
 ### Technologies for RNA + epigenetics
-1. Angermueller C, Clark SJ, Lee HJ, Macaulay IC, Teng MJ, Hu TX, Krueger F, Smallwood S, Ponting CP, Voet T, Kelsey G, Stegle O, Reik W: **Parallel single-cell sequencing links transcriptional and epigenetic heterogeneity**. *Nat. Methods* 2016, **13**:229--232.
-1. Cao J, Cusanovich DA, Ramani V, Aghamirzaie D, Pliner HA, Hill AJ, Daza RM, McFaline-Figueroa JL, Packer JS, Christiansen L and Steemers FJ: **Joint profiling of chromatin accessibility and gene expression in thousands of single cells**. *Science* 2018, **361**:1380-1385.
+1. ~~Angermueller C, Clark SJ, Lee HJ, Macaulay IC, Teng MJ, Hu TX, Krueger F, Smallwood S, Ponting CP, Voet T, Kelsey G, Stegle O, Reik W: **Parallel single-cell sequencing links transcriptional and epigenetic heterogeneity**. *Nat. Methods* 2016, **13**:229--232.~~
+1. ~~Cao J, Cusanovich DA, Ramani V, Aghamirzaie D, Pliner HA, Hill AJ, Daza RM, McFaline-Figueroa JL, Packer JS, Christiansen L and Steemers FJ: **Joint profiling of chromatin accessibility and gene expression in thousands of single cells**. *Science* 2018, **361**:1380-1385.~~
 
 ### Technologies for DNA + epigenetics
 1. Li G, Liu Y, Zhang Y, Kubo N, Yu M, Fang R, Kellis M, Ren B: **Joint profiling of DNA methylation and chromatin architecture in single cells**. *Nat. Methods* 2019, **16**:991--993.
