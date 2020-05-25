@@ -11,6 +11,7 @@ The _Single Cell Multimodal Journal Club_ parses through the emerging literature
 
 ![A pink eukaryotic cell that is whispering "Shh"](https://imgur.com/0gSiKe4)
 
+![cell](https://imgur.com/0gSiKe4)
 Eisenstein’s paper highlights single cell multimodal emerging methods and the people behind them. Instead of re-writing the paper, I will provide a table summary of the sequencing method, the scientist (I am crediting the people mentioned in the paper only. Please forgive me for missing the teams involved), the type of molecules measured with the technique and the type of experiments:
 
 | Method |   Person   |  Molecules measured |  Case studies |
