@@ -1,7 +1,7 @@
 
 ### by Kelly Eckenrode
 
-The _Single Cell Multimodal Journal Club_ parses through the emerging literature in the field thats ranges from reviews, experimental innovations and analysis pipeline papers. The group meets weekly on Zoom and consists of both bioinformaticians and biologists. This blog is a casual reflection of the papers and our discussion.
+The _Single Cell Multimodal Journal Club_ parses through the emerging literature that ranges from reviews, experimental innovations and analysis pipeline papers. The group meets weekly on Zoom and consists of both bioinformaticians and biologists. This blog is a casual reflection of the papers and our discussion.
 
 ***
 
