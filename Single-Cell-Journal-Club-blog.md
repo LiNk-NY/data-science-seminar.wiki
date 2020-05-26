@@ -7,7 +7,7 @@ The _Single Cell Multimodal Journal Club_ parses the emerging literature that ra
 
 ## ["The secret life of cells"](https://www.nature.com/articles/s41592-019-0698-y) 
 
-“The secret life of cells” by Michael Eisenstein was our first paper, an editorial piece with a coy and curious title. As if cells have an agenda to hide their molecular business. What kind of business does a cell have anyways? Cellular business  generally entails receiving, processing and responding to stimuli. Researchers have been trying to decode the processing language and its mechanisms since the discovery of cells in 1665 by Robert Hooke. With his candle lit microscope, Hooke described what he described as individual ‘miniaturized rooms’, which we know today as single cells. Single cell technology has evolved far from Hooke’s makeshift microscope, yet the desire to unveil the secrets of cells remains.
+“The secret life of cells” by Michael Eisenstein was our first paper, an editorial piece with a coy and curious title. As if cells have an agenda to hide their molecular business. What kind of business does a cell have anyways? Cellular business  generally entails receiving, processing and responding to stimuli. Researchers have been trying to decode the processing language and its mechanisms since the discovery of cells in 1665 by Robert Hooke. With his candle lit microscope, Hooke described individual ‘miniaturized rooms’, which we know today as single cells. Single cell technology has evolved far from Hooke’s makeshift microscope, yet the desire to unveil the secrets of cells remains.
 
 ![A pink eukaryotic cell that is whispering "Shh"](https://github.com/kbeckenrode/illustrations/blob/master/celll300.png)
 
