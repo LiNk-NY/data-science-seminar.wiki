@@ -15,9 +15,9 @@
 |  [Integrative single-cell analysis](https://paperpile.com/shared/Hywhhv)  | 2020-05-18 | Dominik Szabo | [slides](https://docs.google.com/presentation/d/1uWq2AQ7oZzJMlLwFsJvCnCRZcwmATFW_zj9N44jZqr8/edit?usp=sharing) [video](https://zoom.us/rec/share/y8J3fuHC7l1LGLPh5l7WWrQZQojLX6a80XNP-KALzkmJLtWB010dOBlPAKglBcZJ)
 |  Computational methods for single-cell omics across modalities  | 2020-05-25 | Dario Righelli |[slides](https://drive.google.com/open?id=13za-gChDafxvkj7VWIiVfy0yPGGCU7Sa) [video](https://zoom.us/rec/share/1cAsbKys7X1LEtbfzH_9c4AgR5b8X6a813cd8vEKzU-XxSrS8SOJLAwjMJNj99xm)
 | CiteFuse enables multi-modal analysis of CITE-seq data | 2020-06-01 | Isaac Virshup | [slides](https://cloudstor.aarnet.edu.au/plus/s/oYy1CK95CprLvzN) [video](https://zoom.us/rec/share/yM1WI-vQ5GVIGInmwV3kZf94B9njaaa81CIZ_qUNmE-EMZRKiQdbB_fK98pcXD50)
-|  Parallel single-cell sequencing links transcriptional and epigenetic heterogeneity| 2020-06-08 | Zhiyuan Hu| [slides](https://www.dropbox.com/s/8yg22tuzloscntk/scMT-seq.pdf?dl=0) [video](https://zoom.us/rec/share/98Vlf7LA81xJZ9aW2UzHf4Q9PtumX6a8gSRKrvEPnx1ieBF29rqvNXvHSaSsX0Z8)
-| Joint profiling of chromatin accessibility and gene expression in thousands of single cells | 2020-06-15 | Davide Risso | 
-| | 2020-06-22 | |
+| Parallel single-cell sequencing links transcriptional and epigenetic heterogeneity| 2020-06-08 | Zhiyuan Hu| [slides](https://www.dropbox.com/s/8yg22tuzloscntk/scMT-seq.pdf?dl=0) [video](https://zoom.us/rec/share/98Vlf7LA81xJZ9aW2UzHf4Q9PtumX6a8gSRKrvEPnx1ieBF29rqvNXvHSaSsX0Z8)
+| N/A | 2020-06-15 | Cancelled | 
+| Joint profiling of chromatin accessibility and gene expression in thousands of single cells| 2020-06-22 |  Davide Risso |
 | | 2020-06-29 | |
 | Special presentation: ""scAI: an unsupervised approach for the integrative analysis of parallel single-cell transcriptomic and epigenomic profiles"| 2020-07-06 **At special time: 10AM EDT/ 4PM CET** |Suoqin Jin |
 | | 2020-07-13 | |
