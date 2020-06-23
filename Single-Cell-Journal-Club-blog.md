@@ -27,7 +27,7 @@ epiScanpy | Maria Colomé-Tatche | Integrate DNA methylation, Chromatin accessib
 
 
 
-## Joint profiling of chromatin accessibility and gene expression in thousands of single cells
+## [Joint profiling of chromatin accessibility and gene expression in thousands of single cells](https://science.sciencemag.org/content/361/6409/1380)
 Science,  Cao, J., Cusanovich, D. A., Ramani, V., Aghamirzaie, D., Pliner, H. A., Hill, A. J., … Shendure, J. (2018)  doi:10.1126/science.aau0730 
 
 A 2018 proof of concept paper on a new single cell co-assay experiment method: sci-CAR (single cell **c**hromatin **a**ccessibility and **R**NA-seq). sci-CAR allows for simultaneous measurements of mRNA and chromatin accessibility from ~16,000 nuclei. How can sci-CAR measure nearly 1000X more cells than other single cell multimodal methods? Combinatorial indexing. 
