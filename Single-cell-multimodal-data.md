@@ -18,7 +18,7 @@
 | Parallel single-cell sequencing links transcriptional and epigenetic heterogeneity| 2020-06-08 | Zhiyuan Hu| [slides](https://www.dropbox.com/s/8yg22tuzloscntk/scMT-seq.pdf?dl=0) [video](https://zoom.us/rec/share/98Vlf7LA81xJZ9aW2UzHf4Q9PtumX6a8gSRKrvEPnx1ieBF29rqvNXvHSaSsX0Z8)
 | N/A | 2020-06-15 | Cancelled | 
 | Joint profiling of chromatin accessibility and gene expression in thousands of single cells| 2020-06-22 |  Davide Risso |[slides](https://docs.google.com/presentation/d/1-Ow_xg3uXDobXrRGg576XZaLio4kH7pCUECfndzyP7E/edit#slide=id.p) [video](https://zoom.us/rec/share/9OB7NezA-WZIHqvA1kbcUJcuP5jUeaa80SIZqadcxUdSH2I5a5BWwpCVJAOb9Lku?startTime=1592827599000)
-| | 2020-06-29 | |
+| [Eleven grand challenges in the single-cell data science](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-1926-6)| 2020-06-29 | Group discussion|
 | Special presentation: ""scAI: an unsupervised approach for the integrative analysis of parallel single-cell transcriptomic and epigenomic profiles"| 2020-07-06 **At special time: 10AM EDT/ 4PM CET** |Suoqin Jin |
 | | 2020-07-13 | |
 | | 2020-07-20 | |
