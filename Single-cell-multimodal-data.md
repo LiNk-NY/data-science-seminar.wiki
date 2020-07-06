@@ -2,6 +2,7 @@
 
 ## Details
 
+* Announcements: [#education-and-training](https://community-bioc.slack.com/archives/CUKAPEE1Y) channel on the community-bioc Slack team (sign up at https://bioc-community.herokuapp.com/). Announcements also on Twitter by [LeviWaldron1](https://twitter.com/LeviWaldron1).
 * When: Monday, 8am EDT / 2PM Central European Time ([any time zone](https://everytimezone.com/s/e29576c6))
 * Meeting notes and PDFs: [https://tinyurl.com/yc6yjkr8](https://tinyurl.com/yc6yjkr8)
 * Where: see Zoom details under [Meeting notes and PDFs](https://tinyurl.com/yc6yjkr8)
