@@ -23,7 +23,7 @@
 | Special presentation: ""scAI: an unsupervised approach for the integrative analysis of parallel single-cell transcriptomic and epigenomic profiles"| 2020-07-06 **At special time: 10AM EDT/ 4PM CET** |Suoqin Jin |
 | [Eleven grand challenges in the single-cell data science](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-1926-6) | 2020-07-13 | Simone Tiberi|
 | | 2020-07-20 | |
-| | 2020-07-27 | |
+| | 2020-07-27 | cancelled for [BioC2020](https://bioc2020.bioconductor.org) |
 | | 2020-08-03 | |
 | | 2020-08-10 | |
 | | 2020-08-17 | |
