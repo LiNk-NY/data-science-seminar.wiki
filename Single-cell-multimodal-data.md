@@ -20,7 +20,7 @@
 | N/A | 2020-06-15 | Cancelled | 
 | Joint profiling of chromatin accessibility and gene expression in thousands of single cells| 2020-06-22 |  Davide Risso |[slides](https://docs.google.com/presentation/d/1-Ow_xg3uXDobXrRGg576XZaLio4kH7pCUECfndzyP7E/edit#slide=id.p) [video](https://zoom.us/rec/share/9OB7NezA-WZIHqvA1kbcUJcuP5jUeaa80SIZqadcxUdSH2I5a5BWwpCVJAOb9Lku?startTime=1592827599000)
 | [Eleven grand challenges in the single-cell data science](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-1926-6) Challenges 1-3| 2020-06-29 | Group discussion| [Meeting notes](https://tinyurl.com/yc6yjkr8)
-| Special presentation: ""scAI: an unsupervised approach for the integrative analysis of parallel single-cell transcriptomic and epigenomic profiles"| 2020-07-06 **At special time: 10AM EDT/ 4PM CET** |Suoqin Jin |
+| Special presentation: ""scAI: an unsupervised approach for the integrative analysis of parallel single-cell transcriptomic and epigenomic profiles"| 2020-07-06 **At special time: 10AM EDT/ 4PM CET** |Suoqin Jin |[Video](https://zoom.us/rec/share/4NBcKZShr0ZOTavu6xnERJJ5OJXBeaa8hyEf-6cMzRn2B1ez3HaJ94oqxAawQ3NE)
 | [Eleven grand challenges in the single-cell data science](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-1926-6) | 2020-07-13 | Simone Tiberi|
 | | 2020-07-20 | |
 | | 2020-07-27 | cancelled for [BioC2020](https://bioc2020.bioconductor.org) |
