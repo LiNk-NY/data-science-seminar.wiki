@@ -24,7 +24,7 @@
 | [Eleven grand challenges in the single-cell data science](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-1926-6) | 2020-07-13 | Simone Tiberi| [video](https://zoom.us/rec/share/vfNJNYzVyGpJXKv0xV7neKQlQ9vfT6a81CQe86AInUvFK_p7qoGNrq3c1Am54Tg7) |
 | [MOFA+: a statistical framework for comprehensive integration of multi-modal single-cell data](https://doi.org/10.1186/s13059-020-02015-1) | 2020-07-20 | Robert Castelo | [video](https://zoom.us/rec/play/tJ0kde6u-mg3GtCdsASDAPZ_W43ueKisgXRPq6dcykfjACYFMwCiN-MRZeAKSEd0oen0evSOoFhJfnHM?continueMode=true)
 | | 2020-07-27 | cancelled for [BioC2020](https://bioc2020.bioconductor.org) |
-| "Single-cell multimodal omics: the power of many"| 2020-09-14 | Rajiv Tripathi ||
+| ["Single-cell multimodal omics: the power of many"](https://www.nature.com/articles/s41592-019-0691-5)| 2020-09-14 | Rajiv Tripathi ||
 || |
 
 
