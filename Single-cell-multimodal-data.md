@@ -22,7 +22,7 @@
 | [Eleven grand challenges in the single-cell data science](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-1926-6) Challenges 1-3| 2020-06-29 | Group discussion| [Meeting notes](https://tinyurl.com/yc6yjkr8)
 | Special presentation: ""scAI: an unsupervised approach for the integrative analysis of parallel single-cell transcriptomic and epigenomic profiles"| 2020-07-06 **At special time: 10AM EDT/ 4PM CET** |Suoqin Jin |[video](https://zoom.us/rec/share/4NBcKZShr0ZOTavu6xnERJJ5OJXBeaa8hyEf-6cMzRn2B1ez3HaJ94oqxAawQ3NE)
 | [Eleven grand challenges in the single-cell data science](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-1926-6) | 2020-07-13 | Simone Tiberi| [video](https://zoom.us/rec/share/vfNJNYzVyGpJXKv0xV7neKQlQ9vfT6a81CQe86AInUvFK_p7qoGNrq3c1Am54Tg7) |
-| [MOFA+: a statistical framework for comprehensive integration of multi-modal single-cell data](https://doi.org/10.1186/s13059-020-02015-1) | 2020-07-20 | Robert Castelo | [video](https://zoom.us/rec/play/tJ0kde6u-mg3GtCdsASDAPZ_W43ueKisgXRPq6dcykfjACYFMwCiN-MRZeAKSEd0oen0evSOoFhJfnHM?continueMode=true)
+| [MOFA+: a statistical framework for comprehensive integration of multi-modal single-cell data](https://doi.org/10.1186/s13059-020-02015-1) | 2020-07-20 | Robert Castelo | [video](https://zoom.us/rec/share/z5ZrdeD2qkBOEo3t42vEQ5VmWdvdaaa80CEZ_adZnUg2MpIByQ_BVigaGGI9ZYFN)
 | | 2020-07-27 | cancelled for [BioC2020](https://bioc2020.bioconductor.org) |
 | ["Single-cell multimodal omics: the power of many"](https://www.nature.com/articles/s41592-019-0691-5)| 2020-09-14 | Rajiv Tripathi ||
 || |
