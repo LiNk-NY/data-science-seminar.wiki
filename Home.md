@@ -1,42 +1,39 @@
 ## Details
 
-* Hernán MA, Robins JM (2020). [Causal Inference: What If][1]. Boca Raton: Chapman & Hall/CRC.
-* When: 5pm CET (Italy/Austria, GMT +02). This is noon NYC time in March ([March in any time zone][March time]) and 11am NYC time in April+ ([April+ in any time zone][April+ time])
-* Where: https://tinyurl.com/datasciencebb
+* Wickham H (2019). [Advanced R][1]. Boca Raton: Chapman & Hall/CRC.
+* When: 11AM US Eastern Time. 
+* Where: Zoom (please sign up to receive the zoom link)
 * Email List: https://groups.google.com/forum/#!forum/stat_learning
 
 ## Schedule
 
-| Sections |    Date    |      Presenter |
+| Chapters |    Date    |      Presenter |
 |----------|:----------:|----------------|
-| Intro    | 2019-10-16 |   Levi & Arne  |
-| 1.1-1.5  | 2019-10-23 |  roland        |
-| OFF      | 2019-10-30 |  none          |
-| OFF      | 2019-11-06 |  none          |
-| 2.1-2.3  | 2019-11-13 |  Peter K.      |
-| 2.4      | 2019-11-20 |  Merv          |
-| 3.1-3.3  | 2019-11-27 |  Martin        |
-| 3.4-3.6  | 2019-12-04 |  Peter C.      |
-| 4.1-4.3  | 2019-12-11 |  Greg          |
-| 4.4-4.6  | 2019-12-18 |  Sehyun        |
-| OFF      | 2019-12-25 |  none          |
-| OFF      | 2020-01-01 |  none          |
-| 5.1-5.3  | 2020-01-08 |  Hanna         |
-| 5.4-5.6  | 2020-01-15 |  Jiaqi         |
-| 6.1-6.2  | 2020-01-22 |  Aurel Prosz   |
-| 6.3-6.4 | 2020-03-18 ([March time][]) |  Roland  |
-| 6.1-6.4 extra | 2020-03-25 | ALL |
-| none    | 2020-04-01 | none |
-| 6.5-6.6 | 2020-04-08 ([April+ time][]) | Hannah |
-| 7.1-7.2 | 2020-04-22 | Christina |
-| none    | 2020-04-29 | none |
-| 7.3-7.4 | 2020-05-06 | Thomas |
-| 7.5-7.6 | 2020-05-13 | Roland |
-| 8.1-8.3 | 2020-05-20 | Chloe |
-| none    | 2020-05-27 |none  |
-|8.4-8.6  | 2020-06-03 | Roland|
+| 1 and 2  | 2023-01-19 |   Chloe        |
+| 3        | 2024-01-26 |                |
+| 4        | 2024-02-02 |                |
+| 5        | 2024-02-09 |                |
+| 6        | 2024-02-16 |                |
+| 7        | 2024-02-23 |                |
+| 8        | 2024-03-01 |                |
+| 9        | 2024-03-08 |                |
+| 10       | 2024-03-15 |                |
+| 11       | 2024-03-22 |                |
+| 12       | 2024-03-29 |                |
+| 13       | 2024-04-05 |                |
+| 14       | 2024-04-12 |                |
+| 15       | 2024-04-19 |                |
+| 16       | 2024-04-26 |                |
+| 17       | 2024-05-03 |                |
+| 18       | 2024-05-10 |                |
+| 19       | 2024-05-17 |                |
+| 20       | 2024-05-24 |                |
+| 21       | 2024-05-31 |                |
+| 22       | 2024-06-07 |                |
+| 23       | 2024-06-14 |                |
+| 24       | 2024-06-21 |                |
+| 25       | 2024-06-28 |                |
 
-[March time]: https://everytimezone.com/s/dbc02a3c
-[April+ time]: https://everytimezone.com/s/a784470e
 
-[1]: https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/
+
+[1]: https://adv-r.hadley.nz/
