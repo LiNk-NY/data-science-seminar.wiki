@@ -14,7 +14,7 @@
 | 4        | 2024-02-02 |Tram (tram-nguyen-n)|
 | 5        | 2024-02-09 |Andre Nana      |
 | 6        | 2024-02-16 |Marcel Ramos (LiNk-NY)|
-| 7        | 2024-02-23 |                |
+| 7        | 2024-02-23 |Marcel Ramos (LiNk-NY)|
 | 8        | 2024-03-01 |Yoon Ji         |
 | 9        | 2024-03-08 |                |
 | 10       | 2024-03-15 |                |
