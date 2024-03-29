@@ -21,7 +21,7 @@
 | 9        | 2024-03-22 |Marcel Ramos (LiNk-NY)|
 | 10       | 2024-03-29 |Marcel Ramos (LiNk-NY)|
 | 11       | 2024-03-29 |Marcel Ramos (LiNk-NY)|
-| 12       | 2024-04-12 |    Chloe            |
+| 12       | 2024-04-12 |    Chloe (cmirzayi)            |
 | 13       | 2024-04-19 |                |
 | 14       | 2024-04-26 |                |
 | 15       | 2024-05-03 |                |
