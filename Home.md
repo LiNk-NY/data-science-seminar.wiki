@@ -1,7 +1,7 @@
 ## Details
 
 * Wickham H (2019). [Advanced R][1]. Boca Raton: Chapman & Hall/CRC.
-* When: 11AM US Eastern Time. 
+* When: 11AM US Eastern Time.
 * Where: Zoom (please sign up to receive the zoom link)
 * Email List: https://groups.google.com/forum/#!forum/stat_learning
 
@@ -20,20 +20,20 @@
 | 8        | 2024-03-15 | Jen (jwokaty)  |
 | 9        | 2024-03-22 |Marcel (LiNk-NY)|
 | 10 & 11  | 2024-03-29 |Marcel (LiNk-NY)|
-| 12       | 2024-04-12 |    Chloe (cmirzayi)            |
-| 13       | 2024-04-19 |  Jackie (jshevin)             |
-| 14       | 2024-04-26 |Tram (tram-nguyen-n)|
-| 15       | 2024-05-03 |Marcel (LiNk-NY)|
-| 16       | 2024-05-10 |                |
-| 17       | 2024-05-17 |                |
-| 18       | 2024-05-24 |                |
-| 19       | 2024-05-31 |                |
-| 20       | 2024-06-07 |                |
-| 21       | 2024-06-14 |                |
-| 22       | 2024-06-21 |                |
-| 23       | 2024-06-28 |                |
-| NA       | 2024-07-05 |         BREAK       |
-| 24       | 2024-07-12|                |
+| 12       | 2024-04-26 |Chloe (cmirzayi)|
+| 13       | 2024-05-03 |Jackie (jshevin)|
+| 14       | 2024-05-10 |Tram (tram-nguyen-n)|
+| 15       | 2024-05-17 |Marcel (LiNk-NY)|
+| 16       | 2024-05-24 |                |
+| 17       | 2024-05-31 |                |
+| 18       | 2024-06-07 |                |
+| 19       | 2024-06-14 |                |
+| 20       | 2024-06-21 |                |
+| 21       | 2024-06-28 |                |
+| NA       | 2024-07-05 |    BREAK       |
+| 22       | 2024-07-12 |                |
+| 24       | 2024-07-19 |                |
+| 25       | 2024-07-26 |                |
 
 
 
